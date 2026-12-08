@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DB Cargo – Strategisches Portfoliomanagement Workshop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="shell-header">
+  <span class="brand">IBM <span>Apptio</span></span>
+  <span class="sep">|</span>
+  <span>DB Cargo SPM Workshop</span>
+  <span class="meta">9. Dezember 2026 · Ehningen / Remote</span>
+</header>
+
+<nav class="side-nav" aria-label="Folien">
+  <ul>
+    <li><a href="#s1" class="active"><span class="num">01</span>Titel</a></li>
+    <li><a href="#s2"><span class="num">02</span>Herausforderungen heute</a></li>
+    <li><a href="#s3"><span class="num">03</span>Reifegrad</a></li>
+    <li><a href="#s4"><span class="num">04</span>Zielbild</a></li>
+    <li><a href="#s5"><span class="num">05</span>Funktionen und Interesse</a></li>
+    <li><a href="#s6"><span class="num">06</span>Initiativen &amp; Business Cases</a></li>
+    <li><a href="#s7"><span class="num">07</span>Work-Item-Struktur &amp; SAFe</a></li>
+    <li><a href="#s8"><span class="num">08</span>Azure DevOps Integration</a></li>
+    <li><a href="#s9"><span class="num">09</span>Finanzplanung</a></li>
+    <li><a href="#s10"><span class="num">10</span>Mehrjahres- &amp; Rollierende Planung</a></li>
+    <li><a href="#s11"><span class="num">11</span>Nächster Schritt</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <!-- 01 -->
+  <section class="slide" id="s1">
+    <div class="slide-inner">
+      <p class="kicker">DB CARGO</p>
+      <h1>Strategisches Portfolio&shy;management</h1>
+      <p class="lead">Vertiefungsworkshop: Initiativen, ADO-Integration und Finanzplanung</p>
+      <div class="byline">
+        <div>9. Dezember 2026 | Ehningen / Remote</div>
+        <div>IBM Apptio · Thomas Köppner / Julian Mischinger</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 -->
+  <section class="slide" id="s2">
+    <div class="slide-inner">
+      <p class="eyebrow">02 · DB Cargo | SPM Workshop</p>
+      <h2>Die größten Herausforderungen heute</h2>
+      <div class="grid cols-3">
+        <div class="tile"><h3>Finanzsteuerung in Excel</h3><p>Budgets, Ist-Kosten und rollierende Forecasts sind manuell verteilt.</p></div>
+        <div class="tile"><h3>Getrennte Datenwelten</h3><p>Strategie, ADO-Arbeit und SAP-/Finanzdaten sind nicht durchgängig verbunden.</p></div>
+        <div class="tile"><h3>Begrenzte Transparenz</h3><p>Kein einfacher Drill-down auf Leistungsfortschritt und Wirtschaftlichkeit.</p></div>
+        <div class="tile"><h3>Hoher Abstimmungsaufwand</h3><p>SAP-/Systel-Abgleich: 30–40&nbsp;% Abweichung nach sechs Monaten manueller Nachverfolgung.</p></div>
+        <div class="tile"><h3>SAFe im Aufbau</h3><p>Erstes PI Planning abgeschlossen; Prozess- und Tool-Lücken erkennbar.</p></div>
+        <div class="tile"><h3>Ressourcen &amp; LVN</h3><p>Skill-basierte Übersicht und LVN-Unterstützung fehlen bzw. erfolgen manuell.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 -->
+  <section class="slide" id="s3">
+    <div class="slide-inner">
+      <p class="eyebrow">03 · DB Cargo | SPM Workshop</p>
+      <h2>Reifegrad: Selbsteinschätzung DB Cargo</h2>
+      <p class="sub-label">Bewertung auf einer Skala von 1 bis 10</p>
+      <div class="meter">
+        <div class="row"><h3>Transparenz</h3><span class="score">3 <small>/ 10</small></span></div>
+        <div class="bar"><span style="width:30%"></span></div>
+        <div class="scale"><span>1</span><span>10</span></div>
+      </div>
+      <div class="meter">
+        <div class="row"><h3>Alignment</h3><span class="score">4 <small>/ 10</small></span></div>
+        <div class="bar"><span style="width:40%"></span></div>
+        <div class="scale"><span>1</span><span>10</span></div>
+      </div>
+      <div class="meter">
+        <div class="row"><h3>Agilität</h3><span class="score">4 <small>/ 10</small></span></div>
+        <div class="bar"><span style="width:40%"></span></div>
+        <div class="scale"><span>1</span><span>10</span></div>
+      </div>
+      <div class="footnote"><strong>Gemeinsamer Fokus:</strong> Transparenz schaffen, Strategie und Umsetzung verbinden, Steuerung beschleunigen.</div>
+    </div>
+  </section>
+
+  <!-- 04 -->
+  <section class="slide" id="s4">
+    <div class="slide-inner">
+      <p class="eyebrow">04 · DB Cargo | SPM Workshop</p>
+      <h2>Zielbild: finanziell integriertes Portfoliomanagement</h2>
+      <div class="stack">
+        <div class="layer"><h3>STRATEGIE</h3><p>Ziele · Prioritäten · Investitionsentscheidungen</p></div>
+        <div class="arrow">↓</div>
+        <div class="layer"><h3>PORTFOLIO</h3><p>Initiativen · Epics · Business Cases</p></div>
+        <div class="arrow">↓</div>
+        <div class="layer"><h3>UMSETZUNG</h3><p>Features · Teams · Azure DevOps</p></div>
+        <div class="arrow">↓</div>
+        <div class="layer"><h3>FINANZEN</h3><p>Budgets · Ist-Kosten · Forecast · Nutzen</p></div>
+      </div>
+      <div class="footnote">Eine verknüpfte Sicht auf Wert, Fortschritt und Kosten statt isolierter Dateninseln.</div>
+    </div>
+  </section>
+
+  <!-- 05 -->
+  <section class="slide" id="s5">
+    <div class="slide-inner">
+      <p class="eyebrow">05 · DB Cargo | SPM Workshop</p>
+      <h2>Letztes Mal gezeigt: Funktionen und Interesse</h2>
+      <table class="data">
+        <thead><tr><th>Gezeigte Funktion</th><th>Interesse bei DB Cargo</th></tr></thead>
+        <tbody>
+          <tr><td>Strategische Ziele &amp; Portfolio</td><td>Verbindung von Strategie und Initiativen</td></tr>
+          <tr><td>ADO-Synchronisation</td><td>Keine doppelte Pflege, durchgängiger Arbeitsfluss</td></tr>
+          <tr><td>Budgets, Ist-Kosten &amp; Forecasts</td><td>Finanzielle Transparenz und Steuerung</td></tr>
+          <tr><td>Lean Business Cases</td><td>Wirtschaftlichkeit je Initiative / Epic</td></tr>
+          <tr><td>Ressourcen- und Skill-Management</td><td>Teamübergreifende Ressourcen finden</td></tr>
+          <tr><td>PI Planning &amp; Abhängigkeiten</td><td>SAFe-Einführung unterstützen</td></tr>
+          <tr><td>Demand Intake &amp; Priorisierung</td><td>Strukturierte Aufnahme neuer Anforderungen</td></tr>
+          <tr><td>Mehrjahresplanung</td><td>Projekt- und Budgetvergleich über Jahre</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 06 -->
+  <section class="slide" id="s6">
+    <div class="slide-inner">
+      <p class="eyebrow">06 · DB Cargo | SPM Workshop</p>
+      <h2>Initiativen und Lean Business Cases in Targetprocess</h2>
+      <p class="sub-label">Beispiel: Lokomotivumlaufzeiten optimieren</p>
+      <div class="steps">
+        <div class="step"><span class="n">1</span><div><h3>Strategischer Beitrag</h3><p>Welches Ziel wird unterstützt?</p></div></div>
+        <div class="step"><span class="n">2</span><div><h3>Investitionsentscheidung</h3><p>Aufwand, Budget und erwarteter Nutzen</p></div></div>
+        <div class="step"><span class="n">3</span><div><h3>Umsetzung</h3><p>Epics, Features, Teams und Fortschritt</p></div></div>
+        <div class="step"><span class="n">4</span><div><h3>Nutzenkontrolle</h3><p>Ist-Kosten und realisierter Nutzen</p></div></div>
+      </div>
+      <div class="footnote"><strong>Demo-Frage:</strong> Wie verändert sich der Business Case von der Genehmigung bis zur Nutzenrealisierung?</div>
+    </div>
+  </section>
+
+  <!-- 07 -->
+  <section class="slide" id="s7">
+    <div class="slide-inner">
+      <p class="eyebrow">07 · DB Cargo | SPM Workshop</p>
+      <h2>Work-Item-Struktur und SAFe-Prozess: Portfolio bis Team</h2>
+      <div class="stack">
+        <div class="layer">
+          <div class="txt"><h3>PORTFOLIO</h3><p>Strategische Themen · Portfolio Epics</p></div>
+          <span class="tag blue">Targetprocess</span>
+        </div>
+        <div class="arrow">↓</div>
+        <div class="layer">
+          <div class="txt"><h3>PROGRAM / ART</h3><p>Capabilities · Features · PI Planning</p></div>
+          <span class="tag blue">Targetprocess</span>
+        </div>
+        <div class="arrow">↓</div>
+        <div class="layer">
+          <div class="txt"><h3>TEAM</h3><p>User Stories · Tasks · Bugs</p></div>
+          <span class="tag green">Azure DevOps</span>
+        </div>
+      </div>
+      <div class="footnote">Führendes System und Synchronisationsumfang werden je Work-Item-Typ festgelegt.</div>
+    </div>
+  </section>
+
+  <!-- 08 -->
+  <section class="slide" id="s8">
+    <div class="slide-inner">
+      <p class="eyebrow">08 · DB Cargo | SPM Workshop</p>
+      <h2>Azure DevOps Integration: schematischer Datenfluss</h2>
+      <div class="flow">
+        <div class="node">
+          <span class="label">TARGETPROCESS</span>
+          <h3>Portfolio · Epics · PI Planning</h3>
+          <p>Strategie · Budgets · Reporting</p>
+        </div>
+        <div class="arrows"><span>→</span><span>←</span></div>
+        <div class="node alt">
+          <span class="label">AZURE DEVOPS</span>
+          <h3>Team-Backlogs · User Stories</h3>
+          <p>Tasks · operativer Status</p>
+        </div>
+      </div>
+      <div class="footnote">
+        <strong>Konfigurierbare Synchronisation.</strong>
+        Zu klären: führendes System je Objekt · Feldmapping · Statusübergänge · Abhängigkeiten
+      </div>
+    </div>
+  </section>
+
+  <!-- 09 -->
+  <section class="slide" id="s9">
+    <div class="slide-inner">
+      <p class="eyebrow">09 · DB Cargo | SPM Workshop</p>
+      <h2>Finanzielle Planung und Transparenz auf Portfolioebene</h2>
+      <div class="grid cols-2">
+        <div class="tile"><span class="label">Portfolio-Budget</span><p>Budgetrahmen für strategische Ziele und Investitionsfelder</p></div>
+        <div class="tile"><span class="label">Initiativen / Epics</span><p>Beantragt · genehmigt · Forecast · Ist-Kosten</p></div>
+        <div class="tile"><span class="label">Kostenquellen</span><p>SAP / Excel · Zeiterfassung · Dienstleister · Cloudkosten</p></div>
+        <div class="tile"><span class="label">Nutzen &amp; Abweichungen</span><p>Budgetabweichung und Business-Case-Entwicklung</p></div>
+      </div>
+      <div class="footnote"><strong>Leitfrage:</strong> Welche Finanzdaten sollen in Targetprocess geplant werden, welche werden übernommen?</div>
+    </div>
+  </section>
+
+  <!-- 10 -->
+  <section class="slide" id="s10">
+    <div class="slide-inner">
+      <p class="eyebrow">10 · DB Cargo | SPM Workshop</p>
+      <h2>Mehrjährige und rollierende Budgetplanung</h2>
+      <p class="sub-label">Mehrjahressicht</p>
+      <div class="years"><div>2026</div><div>2027</div><div>2028</div></div>
+      <p class="sub-label">Rollierende Quartalsbetrachtung (schematisch)</p>
+      <div class="grid cols-4">
+        <div class="quarter actual"><h3>Q3 2026</h3><span class="tag green">Ist / aktualisiert</span></div>
+        <div class="quarter actual"><h3>Q4 2026</h3><span class="tag green">Ist / aktualisiert</span></div>
+        <div class="quarter forecast"><h3>Q1 2027</h3><span class="tag">Forecast / geplant</span></div>
+        <div class="quarter forecast"><h3>Q2 2027</h3><span class="tag">Forecast / geplant</span></div>
+      </div>
+      <div class="footnote"><strong>Im Workshop klären:</strong> Budgetperioden, Forecast-Rhythmus, Versionierung und Datenquellen.</div>
+    </div>
+  </section>
+
+  <!-- 11 -->
+  <section class="slide" id="s11">
+    <div class="slide-inner">
+      <p class="eyebrow">11 · DB Cargo | SPM Workshop</p>
+      <h2>Nächster Schritt: Custom Demo</h2>
+      <p class="sub-label">Einen konkreten DB-Cargo-Prozess exemplarisch Ende-zu-Ende abbilden</p>
+      <div class="steps horizontal">
+        <div class="step"><span class="n">1</span><div><h3>Use Case auswählen</h3><p>Initiative, Prozess und wichtigste Fragestellung</p></div></div>
+        <div class="step"><span class="n">2</span><div><h3>Beispieldaten definieren</h3><p>Work Items, Budgets, ADO-Struktur</p></div></div>
+        <div class="step"><span class="n">3</span><div><h3>Custom Demo konfigurieren</h3><p>Gezielter Durchlauf mit DB-Cargo-Szenario</p></div></div>
+      </div>
+      <div class="footnote">Fokus auf fachlichen Fit und Integrationskonzept</div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">DB Cargo · SPM Workshop · 9. Dezember 2026 · IBM Apptio</footer>
+
+<script>
+  (function () {
+    var links = document.querySelectorAll('.side-nav a');
+    var map = {};
+    links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          links.forEach(function (a) { a.classList.remove('active'); });
+          map[e.target.id].classList.add('active');
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    document.querySelectorAll('section.slide').forEach(function (s) { io.observe(s); });
+  })();
+</script>
+</body>
+</html>
